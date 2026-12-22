@@ -32,6 +32,39 @@ I designed a read-only research and backtesting prototype with a dashboard, sepa
 
 [Research code and results](https://github.com/csinga/paperdesk-research)
 
+## Map and research archive
+
+[Browse the full atlas](https://csinga.github.io/#projects) · [Portfolio source](https://github.com/csinga/csinga.github.io)
+
+The atlas pairs 24 studies with 39 original figures. Use the study links to open the maps and the code links to run the corresponding analysis. Sample inputs are labeled separately from observations.
+
+| Study | Location or setting | Repository |
+| --- | --- | --- |
+| [Connecting metropolitan Denver](https://csinga.github.io/projects/denver/) | Colorado, USA | [Code](https://github.com/csinga/denver-transit-access) |
+| [Distance to long-term care](https://csinga.github.io/projects/nj-care/) | New Jersey, USA | [Code](https://github.com/csinga/nj-long-term-care-access) |
+| [Population map design in Texas](https://csinga.github.io/projects/texas/) | Texas, USA | [Code](https://github.com/csinga/texas-population-cartography) |
+| [Streets, rivers and public services](https://csinga.github.io/projects/planning/) | Central Africa | [Code](https://github.com/csinga/urban-infrastructure-atlas) |
+| [A year-by-year view of forest loss](https://csinga.github.io/projects/kivu/) | Kivu, DR Congo | [Code](https://github.com/csinga/kivu-annual-forest-loss) |
+| [Forest edges and settlement](https://csinga.github.io/projects/bas-uele/) | Bas-Uele, DR Congo | [Code](https://github.com/csinga/bas-uele-land-use) |
+| [How far does forest loss extend?](https://csinga.github.io/projects/loss/) | Central Africa | [Code](https://github.com/csinga/Forest-Cover-Loss-Analysis-GIS-Project) |
+| [Patterns of clearing in Tshopo](https://csinga.github.io/projects/tshopo/) | Tshopo, DR Congo | [Code](https://github.com/csinga/tshopo-forest-hotspots) |
+| [Three countries, one forest atlas series](https://csinga.github.io/projects/facet/) | Central Africa · FACET | [Code](https://github.com/csinga/facet-forest-atlases) |
+| [Where forest loss clusters](https://csinga.github.io/projects/jackson/) | Jackson County, Oregon | [Code](https://github.com/csinga/jackson-forest-hotspots) |
+| [Cumberland in two snapshots](https://csinga.github.io/projects/cumberland/) | Maryland, USA | [Code](https://github.com/csinga/cumberland-cover-change) |
+| [Development across Westmoreland](https://csinga.github.io/projects/westmoreland/) | Pennsylvania, USA | [Code](https://github.com/csinga/westmoreland-land-use) |
+| [Land cover in Chester County](https://csinga.github.io/projects/chester/) | Pennsylvania, USA | [Code](https://github.com/csinga/chester-county-land-cover) |
+| [Manhattan from Landsat](https://csinga.github.io/projects/manhattan/) | New York City, USA | [Code](https://github.com/csinga/manhattan-land-cover) |
+| [Vegetation across Napa Valley](https://csinga.github.io/projects/napa/) | California, USA | [Code](https://github.com/csinga/napa-valley-ndvi) |
+| [Wetlands, farms and urban edges](https://csinga.github.io/projects/burlington/) | Burlington County, New Jersey | [Code](https://github.com/csinga/burlington-land-cover) |
+| [Where high-resolution imagery exists](https://csinga.github.io/projects/imagery/) | Conservation landscapes | [Code](https://github.com/csinga/satellite-imagery-inventory) |
+| [Classifying blood cell images](https://csinga.github.io/projects/malaria/) | MIT Professional Education | [Code](https://github.com/csinga/MalariaDetection) |
+| [A changing Atlantic shoreline](https://csinga.github.io/projects/coast/) | Muanda, DR Congo | [Code](https://github.com/csinga/atlantic-shoreline-change) |
+| [Fire density through the seasons](https://csinga.github.io/projects/maringa/) | Maringa-Lopori-Wamba, DR Congo | [Code](https://github.com/csinga/maringa-fire-density) |
+| [Flood and erosion in Kinshasa](https://csinga.github.io/projects/open-cities/) | Open Cities Africa · DR Congo | [Code](https://github.com/csinga/open-cities-kinshasa) |
+| [Slopes in the N’djili watershed](https://csinga.github.io/projects/ndjili/) | Kinshasa, DR Congo | [Code](https://github.com/csinga/ndjili-watershed-slopes) |
+| [Terrain and habitat in Virunga](https://csinga.github.io/projects/virunga/) | Albertine Rift, DR Congo | [Code](https://github.com/csinga/virunga-impact-assessment) |
+| [Tracing fire from orbit](https://csinga.github.io/projects/fire/) | Congo Basin | [Code](https://github.com/csinga/congo-basin-fire-monitoring) |
+
 ## Selected projects and earlier work
 
 ### Kintrack · GPS, mobile and web
